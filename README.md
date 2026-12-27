@@ -1,24 +1,12 @@
 # PechLauncher
 
-A simplified Minecraft: Java Edition launcher for Android by Pechgoming, based on [PojavLauncher](https://github.com/PojavLauncherTeam/PojavLauncher).
+A modified build of [PojavLauncher](https://github.com/PojavLauncherTeam/PojavLauncher/tree/gladiolus) (tag `gladiolus`) by Pechgoming.
 
-## Features
-- Landscape-only interface
-- New home screen with version selector and large Play button
-- 6 color themes for the home screen
-- Quick access to settings, accounts and touch controls
-- Game engine from PojavLauncher
+Changes: app name and ID (`com.pechlauncher`), icon, landscape orientation, new home screen and color themes. The game engine is unchanged.
 
-## Status
-Early development. Not fully tested on devices.
-
-## Build
-Run the **Android CI** workflow in the Actions tab, then download the APK from the run's artifacts.
-
-## Requirements
-You need to own Minecraft: Java Edition.
+Download the APK from **Releases**. Build it yourself with `build.sh`.
 
 ## License
-Licensed under LGPL-3.0 (see `LICENSE`). Third-party components keep their own licenses. Thanks to the PojavLauncher team and contributors.
+Based on PojavLauncher, licensed under LGPL-3.0 (see `LICENSE`). Third-party components keep their own licenses.
 
-**Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.**
+Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
